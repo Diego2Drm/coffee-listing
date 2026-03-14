@@ -1,6 +1,15 @@
-@mixin flex-center {
+@use './varibles' as *;
+
+// Definición del mixin con props
+@mixin flex-center($direction: column, $gap: 2rem, $justify: center) {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 1rem;
+  justify-content: $justify;
+  flex-direction: $direction;
+  gap: $gap;
+}
+
+// Normal Mixin
+@mixin Title {
+  color: $star;
+  font-family: 3rem;
 }

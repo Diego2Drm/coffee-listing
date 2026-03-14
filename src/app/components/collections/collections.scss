@@ -1,0 +1,46 @@
+@use '../../../styles/varibles' as *;
+@use '../../../styles/mixins' as *;
+
+.collection {
+  background: $dark;
+  width: 90%;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 2rem;
+}
+
+.collection__container{
+  @include flex-center;
+}
+
+.collection__container-title {
+  color: $primary;
+  font-size: 3rem;
+  text-align: center;
+}
+
+.collection__container-info{
+  color: $secondary;
+  font-weight: 500;
+  font-size: 1.6rem;
+  text-align: center;
+}
+.collection__container-buttons{
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+  gap: 3rem;
+}
+
+.collection__button{
+  background: none;
+  border: none;
+  color: $primary;
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+  font-weight: 600;
+}
+
+.collection__button.collection__button--active{
+  background: $blue;
+}
