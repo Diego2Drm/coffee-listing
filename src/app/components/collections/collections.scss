@@ -11,6 +11,7 @@
 
 .collection__container{
   @include flex-center;
+  margin-block-end: 3.5rem;
 }
 
 .collection__container-title {

@@ -1,0 +1,64 @@
+@use '../../../styles/varibles' as *;
+@use '../../../styles/mixins' as *;
+
+.card {
+  padding: 2rem;
+  @include flex-center;
+  gap: 1rem;
+}
+
+.card__figure {
+  position: relative;
+}
+
+.card__figure-popular {
+  position: absolute;
+  top: 1rem;
+  left: 2rem;
+  background: $accent;
+  padding: 1rem 1.5rem;
+  border-radius: 0 2rem;
+  color: $brown;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.card__figure-img {
+  border-radius: 2rem;
+}
+
+.card__info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card__info-name {
+  color: $primary;
+  font-size: 1.7rem;
+}
+
+.card__info-price {
+  background: $light-green;
+  padding: .5rem 1rem;
+  border-radius: .5rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: $brown;
+}
+
+.card__rating {
+  display: flex;
+  align-items: center;
+  gap: .2rem;
+}
+
+.card__rating-star {
+  color: $primary;
+  font-size: 1.6rem;
+}
+.card__rating-votes{
+  color: $secondary;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
