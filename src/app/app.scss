@@ -1,0 +1,6 @@
+@use '../styles/varibles' as *;
+@use '../styles/mixins' as *;
+
+h1{
+  color: $star;
+}
