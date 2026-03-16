@@ -51,14 +51,25 @@
   display: flex;
   align-items: center;
   gap: .2rem;
+  justify-content: space-between;
 }
 
 .card__rating-star {
   color: $primary;
   font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
 }
-.card__rating-votes{
+
+.card__rating-votes {
   color: $secondary;
   font-size: 1.5rem;
   font-weight: 600;
+}
+
+.card__rating-sold {
+  color: $star;
+  font-weight: bold;
+  font-size: 1.5rem;
 }

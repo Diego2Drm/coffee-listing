@@ -1,6 +1,9 @@
 @use '../styles/varibles' as *;
 @use '../styles/mixins' as *;
 
+main{
+  overflow-x: hidden;
+}
 .img-logo{
   height: 20rem;
 }

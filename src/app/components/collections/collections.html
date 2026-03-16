@@ -17,9 +17,10 @@
     </div>
   </div>
 
-  <app-card></app-card>
-  <app-card></app-card>
-  <app-card></app-card>
+@for (coffee of coffeeService.coffeeList; track coffee.id) {
+  <app-card [coffee]="coffee"></app-card>
+}
+
 </section>
 
 

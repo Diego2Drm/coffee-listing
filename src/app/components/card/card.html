@@ -1,14 +1,38 @@
 <article class="card">
+
   <figure class="card__figure">
+    @if (coffee()?.popular) {
     <span class="card__figure-popular">Popular</span>
-    <img src="https://placehold.co/250x250" alt="" class="card__figure-img">
+    }
+    <img [src]="coffee()?.image" [alt]="coffee()?.name" class="card__figure-img">
   </figure>
+
   <div class="card__info">
-    <h3 class="card__info-name">Cappuccino</h3>
-    <span class="card__info-price">$5.20</span>
+    <h3 class="card__info-name">{{coffee()?.name}}</h3>
+    <span class="card__info-price">{{coffee()?.price}}</span>
   </div>
+
   <div class="card__rating">
-    <p class="card__rating-star">⭐ 4.7</p>
-    <span class="card__rating-votes">(65 votes)</span>
+    @if (coffee()?.votes === 0 ) {
+
+    <div class="card__rating-star">
+      <img src="/Star.svg" alt="start">
+      <span class="card__rating-votes">No rating</span>
+    </div>
+
+    } @else{
+
+    <div class="card__rating-star">
+      <img src="/Star_fill.svg" alt="start_fill">
+      <p>
+        {{coffee()?.rating}}
+      </p>
+      <span class="card__rating-votes">({{coffee()?.votes}} votes)</span>
+    </div>
+
+    }
+    @if(coffee()?.id === 5){
+      <p class="card__rating-sold">Sold Out</p>
+    }
   </div>
 </article>

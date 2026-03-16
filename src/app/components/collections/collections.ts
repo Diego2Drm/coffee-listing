@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { Card } from '../card/card';
+import { CoffeeService } from '../../services/coffee-service';
 
 @Component({
   selector: 'app-collections',
@@ -9,5 +10,6 @@ import { Card } from '../card/card';
   styleUrl: './collections.scss',
 })
 export class Collections {
+  constructor(public coffeeService: CoffeeService) { }
 
 }
