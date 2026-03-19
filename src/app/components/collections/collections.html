@@ -8,19 +8,33 @@
     </p>
 
     <div class="collection__container-buttons">
-      <button class="collection__button collection__button--active">
+      <button class="collection__button"
+      [class.collection__button--active]="activeFilter() === 'all'"
+      (click)="getCoffeesList()">
         All Products
       </button>
-      <button class="collection__button ">
-        Avilable Now
+      <button class="collection__button"
+      [class.collection__button--active]="activeFilter() === 'available'"
+      (click)="getCoffeesListFilter()">
+        Available Now
       </button>
     </div>
   </div>
 
-@for (coffee of coffeeService.coffeeList; track coffee.id) {
-  <app-card [coffee]="coffee"></app-card>
-}
+  @if (isLoading()) {
+  <h3 style="font-size: xx-large; color: bisque;">Loading...</h3>
+  } @else {
+    @if (activeFilter() === 'all') {
+       @for (coffee of coffeesList(); track coffee.id) {
+        <app-card [coffee]="coffee"></app-card>
+        }
+    } @else if(activeFilter() === 'available'){
+       @for (coffee of coffeesList(); track coffee.id) {
+          <app-card [coffee]="coffee"></app-card>
+        }
+    }
 
+  }
 </section>
 
 
